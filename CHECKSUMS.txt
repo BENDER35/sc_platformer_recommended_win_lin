@@ -1,0 +1,5 @@
+# SHA256 de los artefactos de la release v1.0.0
+# SHA256 of the v1.0.0 release assets
+#------------------------------------------------------------
+1bd28270fff79721d81ce109de50c40862a99c73c4607c05f0775082db253404  sc_platformer_recommended_win_lin_v1.0.0.zip
+52d6231d45291b516dac804c608c36589212ce2f7b0d1481b4df6b56f18270f0  install_platformer_recommended.ps1
